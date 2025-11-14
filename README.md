@@ -62,9 +62,11 @@ helping you focus more on building and less on managing scripts.
 
 # $\color{Red}\Huge{\textsf{Important Note!}}$
 
-Because we have $\color{Red}\large{\textbf{NOT}}$ purchased Apple and Microsoft developer accounts,
-you'll currently need to manually bypass system security blocks when running the application.
+Because we have $\color{Red}\large{\textbf{NOT}}$ enrolled in the Apple Developer Program or Microsoft Developer Program, the application is not notarized or code-signed.
+As a result, your operating system may display security warnings or block the app on first launch.
 
+These warnings simply indicate that the app has not gone through Apple/Microsoft’s paid verification process — they do not mean the application contains malware.
+You can safely proceed by manually bypassing the system warning based on your OS instructions.
 
 ## Installation
 
